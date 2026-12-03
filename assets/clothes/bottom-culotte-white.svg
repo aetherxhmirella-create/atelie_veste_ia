@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F2EC"/>
+    </radialGradient>
+    <linearGradient id="culL" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#DCD4C8"/><stop offset="50%" stop-color="#FAF7F2"/><stop offset="100%" stop-color="#CFC6B8"/>
+    </linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="14" stdDeviation="11" flood-color="#1A1816" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <path d="M110,64 L180,64 L180,174 L164,332 L78,324 L100,136 Z" fill="url(#culL)"/>
+    <path d="M180,64 L250,64 L260,136 L282,324 L196,332 L180,174 Z" fill="url(#culL)"/>
+    <path d="M110,58 Q180,64 250,58 L252,80 Q180,86 108,80 Z" fill="#EAE3D7"/>
+    <path d="M142,88 L128,320 M218,88 L232,320" stroke="#B7AD9F" stroke-width="3" opacity="0.35" stroke-linecap="round"/>
+    <circle cx="180" cy="69" r="4.5" fill="#C4B6A0"/>
+  </g>
+</svg>

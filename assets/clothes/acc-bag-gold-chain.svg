@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F2EC"/>
+    </radialGradient>
+    <linearGradient id="bagBody" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#9A5E30"/><stop offset="45%" stop-color="#CF945E"/><stop offset="100%" stop-color="#7F4A22"/>
+    </linearGradient>
+    <linearGradient id="flap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DDA26C"/><stop offset="100%" stop-color="#A86B3B"/>
+    </linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#1A1816" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <path d="M122,192 C122,82 238,82 238,192" fill="none" stroke="#D8B362" stroke-width="7" stroke-dasharray="9 4"/>
+    <rect x="80" y="186" width="200" height="146" rx="18" fill="url(#bagBody)"/>
+    <path d="M80,202 C80,192 88,186 98,186 L262,186 C272,186 280,192 280,202 L280,248 C234,268 126,268 80,248 Z" fill="url(#flap)"/>
+    <rect x="160" y="246" width="40" height="28" rx="5" fill="#E8C778"/>
+    <circle cx="180" cy="260" r="5" fill="#7D4A21"/>
+  </g>
+</svg>

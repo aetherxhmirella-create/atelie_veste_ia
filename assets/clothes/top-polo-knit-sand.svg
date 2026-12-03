@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FFF"/><stop offset="100%" stop-color="#F6F2EC"/></radialGradient>
+    <linearGradient id="poloS" x1="0" y1="0" x2="1" y2="0.2"><stop offset="0%" stop-color="#B9A68B"/><stop offset="45%" stop-color="#E3D4BC"/><stop offset="100%" stop-color="#AE9A7E"/></linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%"><feDropShadow dx="0" dy="15" stdDeviation="11" flood-color="#1A1816" flood-opacity="0.14"/></filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <path d="M132,58 L72,88 L56,168 L94,178 L106,138 L106,330 Q180,338 254,330 L254,138 L266,178 L304,168 L288,88 L228,58 L180,94 Z" fill="url(#poloS)"/>
+    <polygon points="144,54 180,98 134,90" fill="#EAE0CE"/>
+    <polygon points="216,54 180,98 226,90" fill="#D4C3A7"/>
+    <rect x="174" y="96" width="12" height="58" rx="3" fill="#C4B093"/>
+    <circle cx="180" cy="114" r="3" fill="#7D684B"/><circle cx="180" cy="138" r="3" fill="#7D684B"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F2EC"/>
+    </radialGradient>
+    <linearGradient id="corsetG" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#511929"/><stop offset="45%" stop-color="#872D45"/><stop offset="100%" stop-color="#451422"/>
+    </linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#1A1816" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <path d="M116,92 L124,148 M244,92 L236,148" stroke="#6E2136" stroke-width="9" stroke-linecap="round"/>
+    <path d="M118,144 Q152,162 180,148 Q208,162 242,144 L232,298 Q180,322 128,298 Z" fill="url(#corsetG)"/>
+    <!-- Structured boning channels -->
+    <path d="M148,154 L152,302 M180,150 L180,308 M212,154 L208,302" stroke="#390F1B" stroke-width="2" opacity="0.55"/>
+    <path d="M164,154 L166,304 M196,154 L194,304" stroke="#A64660" stroke-width="2" opacity="0.35"/>
+  </g>
+</svg>

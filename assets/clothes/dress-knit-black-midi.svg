@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F2EC"/>
+    </radialGradient>
+    <linearGradient id="knitB" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#171615"/><stop offset="45%" stop-color="#363331"/><stop offset="100%" stop-color="#11100F"/>
+    </linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#1A1816" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Long sleeves + sleek midi body -->
+    <path d="M136,56 L84,74 L56,246 L86,252 L108,136 L124,184 L112,374 Q180,384 248,374 L236,184 L252,136 L274,252 L304,246 L276,74 L224,56 L204,44 L156,44 Z" fill="url(#knitB)"/>
+    <rect x="152" y="38" width="56" height="22" rx="4" fill="#252321"/>
+    <!-- Subtle ribbed knit texture lines -->
+    <path d="M148,70 L142,370 M180,64 L180,376 M212,70 L218,370" stroke="#4D4946" stroke-width="2" opacity="0.3"/>
+  </g>
+</svg>

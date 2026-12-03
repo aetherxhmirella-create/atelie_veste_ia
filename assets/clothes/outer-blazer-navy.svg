@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F2EC"/>
+    </radialGradient>
+    <linearGradient id="navyBody" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#172338"/><stop offset="42%" stop-color="#283B5B"/><stop offset="100%" stop-color="#111B2B"/>
+    </linearGradient>
+    <linearGradient id="sleeveL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#131E30"/><stop offset="60%" stop-color="#253754"/><stop offset="100%" stop-color="#101928"/>
+    </linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#1A1816" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Back collar shadow -->
+    <path d="M144,44 Q180,58 216,44 L212,68 L148,68 Z" fill="#0D1522"/>
+    <!-- Left & Right sleeves -->
+    <path d="M126,56 L78,76 L46,282 L82,288 L104,148 L112,86 Z" fill="url(#sleeveL)"/>
+    <path d="M234,56 L282,76 L314,282 L278,288 L256,148 L248,86 Z" fill="url(#sleeveL)"/>
+    <!-- Torso -->
+    <path d="M126,56 L154,50 L180,174 L206,50 L234,56 L252,144 L256,346 Q180,354 104,346 L108,144 Z" fill="url(#navyBody)"/>
+    <!-- Inner shirt shadow -->
+    <polygon points="154,50 180,174 206,50" fill="#111A29" opacity="0.65"/>
+    <!-- Lapels with specular fold -->
+    <path d="M154,50 L180,174 L138,144 L144,98 L130,84 Z" fill="#2A3F61"/>
+    <path d="M206,50 L180,174 L222,144 L216,98 L230,84 Z" fill="#233654"/>
+    <!-- Buttons & pockets -->
+    <circle cx="180" cy="212" r="6" fill="#C9A25B"/><circle cx="178" cy="210" r="2" fill="#F2DC9F"/>
+    <circle cx="180" cy="250" r="6" fill="#C9A25B"/><circle cx="178" cy="248" r="2" fill="#F2DC9F"/>
+    <rect x="118" y="246" width="44" height="7" rx="2" fill="#101928" opacity="0.7"/>
+    <rect x="198" y="246" width="44" height="7" rx="2" fill="#101928" opacity="0.7"/>
+  </g>
+</svg>

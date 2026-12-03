@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier VesteIA — Provador Realista &amp; Consultoria com IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand">
+        <span class="brand-mark">V</span>
+        <span>
+          <span class="brand-name">Atelier VesteIA</span>
+          <span class="brand-tag">Estúdio Pessoal de Estilo com IA</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a class="nav-link" href="#configurador">Perfil &amp; IA</a>
+        <a class="nav-link" href="#provador">Provador Realista</a>
+        <a class="nav-link" href="#catalogo">Meu Catálogo</a>
+      </nav>
+
+      <button type="button" class="saved-badge-btn" id="openSavedBtn">
+        <span>Looks 100%</span>
+        <span class="count-pill" id="savedCountPill">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">✨ Para todos os estilos e corpos</span>
+          <h1>
+            Você já tem as roupas. Nossa IA cria combinações <em>reais</em> sob medida para você.
+          </h1>
+          <p class="hero-lead">
+            Chega de olhar para o guarda-roupa cheio e não saber o que vestir. Nossa IA cruza sua <strong>expressão de estilo (Feminino, Masculino ou Não Binário)</strong>, seu <strong>tom de pele e subtom</strong>, seu <strong>tipo de cabelo</strong>, a <strong>ocasião</strong> e o <strong>clima</strong> — e mostra tudo com texturas realistas no provador.
+          </p>
+          <div class="hero-actions">
+            <a href="#configurador" class="btn btn-primary">Personalizar Meu Perfil</a>
+            <a href="#catalogo" class="btn btn-outline">Meu Catálogo (<span id="heroCatalogCount">47</span> peças)</a>
+          </div>
+        </div>
+
+        <aside class="pain-card" aria-label="Diferenciais do Atelier VesteIA">
+          <h2 class="pain-card-title">Estúdio completo de imagem pessoal</h2>
+          <ul class="pain-list">
+            <li>
+              <span class="pain-icon">⚧</span>
+              <span><strong>Inclusivo de Verdade:</strong> silhueta anatômica e curadoria adaptadas para estilos <em>Feminino</em>, <em>Masculino</em> e <em>Não Binário</em>.</span>
+            </li>
+            <li>
+              <span class="pain-icon">💇</span>
+              <span><strong>Penteados por Etnia &amp; Fio:</strong> sugestões de cabelo (Crespo/Afro, Cacheado, Ondulado e Liso) testadas direto no provador.</span>
+            </li>
+            <li>
+              <span class="pain-icon">🧵</span>
+              <span><strong>Texturas &amp; Detalhes Reais:</strong> visualize caimento de seda, trama de linho, jeans com pesponto, tricô e couro no manequim HD.</span>
+            </li>
+            <li>
+              <span class="pain-icon">🎛️</span>
+              <span><strong>Personalização Livre:</strong> retire ou adicione qualquer peça do look e gere de novo até atingir 100% das suas expectativas.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Configurador de Perfil, Pele, Cabelo, Ocasião e Clima -->
+    <section class="section" id="configurador">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Consultoria Inteligente</div>
+            <h2 class="section-title">Seu Perfil, Cabelo, Ocasião e Clima</h2>
+            <p class="section-sub">Personalize todos os detalhes para a IA selecionar cores, modelagens e penteados que valorizam você.</p>
+          </div>
+        </div>
+
+        <div class="config-grid">
+          <!-- Card 1: Gênero + Cor de Pele & Subtom -->
+          <article class="config-card">
+            <div class="config-card-head">
+              <div>
+                <span class="step-badge">Passo 01</span>
+                <h3>Identidade &amp; Tom de Pele</h3>
+              </div>
+              <button type="button" class="ai-detect-btn" id="openSkinQuizBtn">✨ IA Descobrir</button>
+            </div>
+
+            <div>
+              <span class="mini-label">Expressão de estilo / silhueta</span>
+              <div class="segmented-group" id="genderGroup" role="radiogroup" aria-label="Expressão de estilo"></div>
+            </div>
+
+            <div>
+              <span class="mini-label">Cor de pele &amp; subtom</span>
+              <div class="skin-grid" id="skinGrid" role="radiogroup" aria-label="Seleção de tom de pele"></div>
+            </div>
+
+            <div class="ai-skin-insight" id="skinInsightBox"></div>
+          </article>
+
+          <!-- Card 2: Etnia Capilar, Penteado & Ocasião -->
+          <article class="config-card">
+            <div class="config-card-head">
+              <div>
+                <span class="step-badge">Passo 02</span>
+                <h3>Cabelo &amp; Ocasião</h3>
+              </div>
+            </div>
+
+            <div>
+              <span class="mini-label">Textura / Etnia capilar</span>
+              <div class="chip-grid" id="hairTextureGrid" role="radiogroup" aria-label="Textura capilar"></div>
+            </div>
+
+            <div>
+              <span class="mini-label">Preferência de penteado</span>
+              <div class="prefs-wrap" id="hairPrefWrap"></div>
+            </div>
+
+            <div>
+              <span class="mini-label">Tema da ocasião</span>
+              <div class="chip-grid" id="occasionGrid" role="radiogroup" aria-label="Tema da ocasião"></div>
+            </div>
+          </article>
+
+          <!-- Card 3: Clima & Preferências de Moda -->
+          <article class="config-card">
+            <div class="config-card-head">
+              <div>
+                <span class="step-badge">Passo 03</span>
+                <h3>Clima &amp; Preferências</h3>
+              </div>
+            </div>
+
+            <div>
+              <span class="mini-label">Previsão / Clima de hoje</span>
+              <div class="chip-grid" id="weatherGrid" role="radiogroup" aria-label="Clima do dia"></div>
+            </div>
+
+            <div>
+              <span class="mini-label">Preferências de vestuário</span>
+              <div class="prefs-wrap" id="prefsWrap"></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="generate-bar">
+          <div class="generate-summary" id="generateSummary"></div>
+          <button type="button" class="btn btn-gold" id="generateLooksBtn">
+            ✨ Gerar Looks &amp; Penteados no Provador
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Provador Realista -->
+    <section class="section studio-section" id="provador">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Estúdio Fotográfico &amp; Provador HD</div>
+            <h2 class="section-title">Visualização Realista no Manequim &amp; Penteados</h2>
+            <p class="section-sub">Veja tecidos, costuras, caimento e penteados em alta definição. Retire ou adicione peças à vontade e gere novamente até ficar 100%.</p>
+          </div>
+        </div>
+
+        <div class="studio-layout">
+          <!-- Coluna Esquerda: Manequim HD + Penteados -->
+          <div class="mannequin-stage">
+            <div class="stage-toolbar">
+              <div class="view-toggle" role="tablist">
+                <button type="button" class="active" id="viewMannequinBtn">Manequim Realista</button>
+                <button type="button" id="viewFlatlayBtn">Peças em Estúdio</button>
+              </div>
+              <span class="score-pill" id="stageScorePill">98% Harmonia</span>
+            </div>
+
+            <div class="mannequin-canvas" id="mannequinCanvas">
+              <div class="thinking-overlay" id="thinkingOverlay">
+                <div class="spinner-ring"></div>
+                <div>
+                  <strong id="thinkingTitle">IA montando seu visual realista...</strong>
+                  <p style="margin:6px 0 0; font-size:0.86rem; color:var(--text-secondary);" id="thinkingSubtitle">
+                    Ajustando silhueta, tecidos, subtom e penteado ideal.
+                  </p>
+                </div>
+              </div>
+
+              <div id="mannequinRenderTarget" style="width:100%; display:flex; justify-content:center;">
+                <canvas id="mannequinCanvasEl" width="760" height="1140" class="mannequin-hd-canvas" aria-label="Manequim realista com look completo"></canvas>
+              </div>
+              <div id="flatlayRenderTarget" style="width:100%; display:none;"></div>
+
+              <div class="mannequin-pedestal-label" id="mannequinSkinLabel"></div>
+            </div>
+
+            <!-- Ideias de Penteados da IA -->
+            <div class="hair-ideas-panel">
+              <div class="hair-panel-head">
+                <div>
+                  <span class="step-badge">Sugestões da IA para seu fio</span>
+                  <h4 style="margin:2px 0 0; font-family:var(--font-serif); font-size:1.08rem;">Ideias de Penteado</h4>
+                </div>
+                <button type="button" class="icon-btn" id="refreshHairBtn">↻ Outras ideias</button>
+              </div>
+              <div class="hair-ideas-grid" id="hairIdeasGrid"></div>
+              <p class="hair-tip-box" id="hairTipBox"></p>
+            </div>
+          </div>
+
+          <!-- Coluna Direita: 3 Opções + Personalização Retirar/Adicionar + Gerar de Novo -->
+          <div>
+            <div class="look-options-tabs" id="lookTabs"></div>
+
+            <div class="look-detail-card">
+              <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap;">
+                <div>
+                  <span class="step-badge" id="lookSubtitleBadge">Proposta da IA</span>
+                  <h3 style="font-family:var(--font-serif); font-size:1.55rem; margin:2px 0 0;" id="activeLookTitle"></h3>
+                </div>
+                <span class="mini-tag" id="generationCounterTag">Geração #1</span>
+              </div>
+
+              <div class="look-rationale" id="activeLookRationale"></div>
+
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
+                <h4 style="margin:0; font-size:0.86rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--text-muted);">
+                  Peças no Manequim (trave, troque ou retire)
+                </h4>
+              </div>
+
+              <div class="look-pieces-list" id="lookPiecesList"></div>
+
+              <!-- Barra para adicionar qualquer peça do catálogo diretamente ao manequim -->
+              <div class="custom-slot-bar">
+                <label for="quickAddPieceSelect" class="regen-label" style="display:block; margin-bottom:8px;">
+                  + Adicionar ou substituir uma peça específica neste look:
+                </label>
+                <div class="custom-slot-controls">
+                  <select id="quickAddPieceSelect" aria-label="Escolher peça do catálogo para vestir no manequim"></select>
+                  <button type="button" class="btn btn-outline btn-sm" id="quickAddPieceBtn">Vestir no Manequim</button>
+                </div>
+              </div>
+
+              <div class="regen-panel">
+                <div>
+                  <span class="regen-label">Quer refinar? Diga à IA o que ajustar na próxima geração:</span>
+                  <div class="tweak-chips" id="tweakChips" style="margin-top:8px;"></div>
+                </div>
+
+                <div class="regen-actions">
+                  <button type="button" class="btn btn-outline" id="regenerateBtn">
+                    ↻ Gerar Looks de Novo
+                  </button>
+                  <button type="button" class="btn btn-primary" id="approveLookBtn">
+                    ✓ Amei! Está 100% como eu queria
+                  </button>
+                </div>
+
+                <div class="approval-toast" id="approvalToast">
+                  Look salvo em <strong>Looks 100%</strong>! Você pode continuar personalizando ou gerando outras opções.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo Completo (Adicionar e Retirar peças) -->
+    <section class="section" id="catalogo">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Seu Acervo Pessoal</div>
+            <h2 class="section-title">Catálogo das Suas Roupas Atuais</h2>
+            <p class="section-sub">Adicione suas próprias peças ou retire do catálogo o que você não possui. A IA usa apenas o que estiver aqui.</p>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline" id="restoreCatalogBtn">↺ Restaurar Padrão</button>
+            <button type="button" class="btn btn-primary" id="openAddModalBtn">+ Adicionar Peça Minha</button>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="filter-pills" id="catalogFilters"></div>
+          <span style="font-size:0.84rem; color:var(--text-muted);" id="catalogShowingCount"></span>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <strong>Atelier VesteIA</strong> — Consultoria inclusiva de estilo, colorimetria, penteados e combinação inteligente de roupas.
+    </div>
+  </footer>
+
+  <!-- Modal: IA Descobrir Tom de Pele & Subtom -->
+  <div class="modal-backdrop" id="skinQuizModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-labelledby="skinQuizTitle">
+      <div class="modal-head">
+        <h3 id="skinQuizTitle">✨ Análise de Tom e Subtom por IA</h3>
+        <button type="button" class="close-btn" data-close-modal="skinQuizModal" aria-label="Fechar">×</button>
+      </div>
+      <p style="color:var(--text-secondary); font-size:0.9rem; margin-top:0;">
+        Responda 3 sinais rápidos e nossa IA selecionará automaticamente sua pele e seu subtom ideais:
+      </p>
+
+      <div class="quiz-question" data-q="depth">
+        <p>1. Qual profundidade descreve melhor a sua pele?</p>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-val="clara">Clara</button>
+          <button type="button" class="quiz-opt" data-val="media">Média / Morena</button>
+          <button type="button" class="quiz-opt" data-val="retinta">Negra / Retinta</button>
+        </div>
+      </div>
+
+      <div class="quiz-question" data-q="veins">
+        <p>2. Olhando o pulso na luz natural, suas veias parecem:</p>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-val="frio">Azuladas ou arroxeadas</button>
+          <button type="button" class="quiz-opt" data-val="quente">Esverdeadas ou oliva</button>
+          <button type="button" class="quiz-opt" data-val="neutro">Mistura dos dois</button>
+        </div>
+      </div>
+
+      <div class="quiz-question" data-q="metal">
+        <p>3. Qual acessório costuma iluminar mais o seu rosto?</p>
+        <div class="quiz-opts">
+          <button type="button" class="quiz-opt" data-val="frio">Prata / Ródio</button>
+          <button type="button" class="quiz-opt" data-val="quente">Dourado / Ouro</button>
+          <button type="button" class="quiz-opt" data-val="neutro">Ambos ficam ótimos</button>
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:16px;">
+        <button type="button" class="btn btn-outline" data-close-modal="skinQuizModal">Cancelar</button>
+        <button type="button" class="btn btn-gold" id="applySkinQuizBtn">Aplicar Diagnóstico da IA</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Adicionar Nova Peça ao Catálogo -->
+  <div class="modal-backdrop" id="addPieceModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-labelledby="addPieceTitle">
+      <div class="modal-head">
+        <h3 id="addPieceTitle">+ Adicionar Roupa ao Meu Catálogo</h3>
+        <button type="button" class="close-btn" data-close-modal="addPieceModal" aria-label="Fechar">×</button>
+      </div>
+
+      <form id="addPieceForm" class="form-grid">
+        <div class="field">
+          <label for="pieceNameInput">Nome da peça</label>
+          <input type="text" id="pieceNameInput" placeholder="Ex: Jaqueta Couro Caramelo" required />
+        </div>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+          <div class="field">
+            <label for="pieceCatInput">Categoria</label>
+            <select id="pieceCatInput">
+              <option value="set">Conjunto Coordenado</option>
+              <option value="dress">Vestido (Peça Única)</option>
+              <option value="top">Parte de Cima</option>
+              <option value="bottom">Calça, Short ou Saia</option>
+              <option value="outer">Terceira Peça / Casaco</option>
+              <option value="shoe">Calçado</option>
+              <option value="accessory">Acessório</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pieceColorInput">Cor principal</label>
+            <input type="color" id="pieceColorInput" value="#8C4A32" style="width:100%; height:42px; border-radius:10px; border:1px solid var(--border-strong); padding:3px;" />
+          </div>
+        </div>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+          <div class="field">
+            <label for="pieceGenderInput">Estilo / Público</label>
+            <select id="pieceGenderInput">
+              <option value="todos">Todos (Unissex / Fluido)</option>
+              <option value="feminino">Feminino</option>
+              <option value="masculino">Masculino</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pieceUndertoneInput">Temperatura da cor</label>
+            <select id="pieceUndertoneInput">
+              <option value="quente">Quente (terrosos, dourados, coral)</option>
+              <option value="frio">Fria (azul, vinho, prata, esmeralda)</option>
+              <option value="neutro">Neutra (off-white, preto, jeans)</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+          <div class="field">
+            <label for="pieceOccasionInput">Ocasião principal</label>
+            <select id="pieceOccasionInput">
+              <option value="elegante">Elegante</option>
+              <option value="romantico">Romântico</option>
+              <option value="casual">Casual Chic</option>
+              <option value="divertida">Divertida &amp; Criativa</option>
+              <option value="trabalho">Social / Trabalho</option>
+              <option value="noite">Noite</option>
+              <option value="passeio">Passeio</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pieceWeatherInput">Clima ideal</label>
+            <select id="pieceWeatherInput">
+              <option value="todos">Todos os climas</option>
+              <option value="quente">Dias quentes (28°C+)</option>
+              <option value="ameno">Clima ameno (20°C)</option>
+              <option value="frio">Frio / Chuvoso</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="pieceImageInput">Foto da sua roupa (opcional)</label>
+          <input type="file" id="pieceImageInput" accept="image/*" />
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:8px;">
+          <button type="button" class="btn btn-outline" data-close-modal="addPieceModal">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Salvar no Catálogo</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal: Looks 100% Aprovados -->
+  <div class="modal-backdrop" id="savedLooksModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-labelledby="savedLooksTitle">
+      <div class="modal-head">
+        <h3 id="savedLooksTitle">♥ Meus Looks 100% Aprovados</h3>
+        <button type="button" class="close-btn" data-close-modal="savedLooksModal" aria-label="Fechar">×</button>
+      </div>
+      <div id="savedLooksContainer" class="saved-list"></div>
+    </div>
+  </div>
+
+  <script src="mannequin-canvas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

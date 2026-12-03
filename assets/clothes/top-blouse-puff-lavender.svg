@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FFF"/><stop offset="100%" stop-color="#F6F2EC"/></radialGradient>
+    <linearGradient id="lavB" x1="0" y1="0" x2="1" y2="0.2"><stop offset="0%" stop-color="#AA97C8"/><stop offset="48%" stop-color="#DFD1F4"/><stop offset="100%" stop-color="#9B87BA"/></linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%"><feDropShadow dx="0" dy="15" stdDeviation="11" flood-color="#1A1816" flood-opacity="0.15"/></filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Romantic puff sleeves & sweetheart neckline -->
+    <path d="M128,82 C90,72 64,128 84,186 L118,178 L122,306 Q180,318 238,306 L242,178 L276,186 C296,128 270,72 232,82 Q204,116 180,104 Q156,116 128,82 Z" fill="url(#lavB)"/>
+    <path d="M138,142 Q180,162 222,142" fill="none" stroke="#8570A4" stroke-width="2" opacity="0.45"/>
+  </g>
+</svg>

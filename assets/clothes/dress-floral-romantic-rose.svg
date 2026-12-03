@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FFF"/><stop offset="100%" stop-color="#F6F2EC"/></radialGradient>
+    <linearGradient id="roseDr" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0%" stop-color="#C98D91"/><stop offset="45%" stop-color="#F3C7C9"/><stop offset="100%" stop-color="#BC7F83"/></linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%"><feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#1A1816" flood-opacity="0.14"/></filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <path d="M138,44 L96,74 L76,120 L108,132 L124,104 L126,174 L74,366 Q180,390 286,366 L234,174 L236,104 L252,132 L284,120 L264,74 L222,44 Q180,104 138,44 Z" fill="url(#roseDr)"/>
+    <path d="M126,174 Q180,188 234,174" fill="none" stroke="#9F6166" stroke-width="2.5" opacity="0.55"/>
+    <path d="M144,184 L120,368 M180,188 L180,378 M216,184 L240,368" stroke="#9F6166" stroke-width="4" opacity="0.22" stroke-linecap="round"/>
+    <!-- Delicate floral print accents -->
+    <circle cx="152" cy="242" r="4" fill="#FFF7F8" opacity="0.65"/><circle cx="206" cy="268" r="4" fill="#FFF7F8" opacity="0.65"/>
+    <circle cx="136" cy="306" r="4.5" fill="#FFF7F8" opacity="0.65"/><circle cx="222" cy="324" r="4" fill="#FFF7F8" opacity="0.65"/>
+    <circle cx="176" cy="296" r="3.5" fill="#FFF7F8" opacity="0.65"/>
+  </g>
+</svg>

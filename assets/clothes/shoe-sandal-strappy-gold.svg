@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F2EC"/>
+    </radialGradient>
+    <linearGradient id="goldShoe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3DB99"/><stop offset="45%" stop-color="#C99E4E"/><stop offset="100%" stop-color="#8C6726"/>
+    </linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#1A1816" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Back sandal -->
+    <path d="M144,174 L138,270 L148,270 L156,214 L232,240 L306,238 C294,252 246,254 198,236 L144,196 Z" fill="url(#goldShoe)"/>
+    <path d="M140,174 L182,174 M246,222 L282,238" stroke="url(#goldShoe)" stroke-width="8" stroke-linecap="round"/>
+    <!-- Front sandal -->
+    <path d="M84,218 L78,314 L88,314 L96,258 L172,284 L246,282 C234,296 186,298 138,280 L84,240 Z" fill="url(#goldShoe)"/>
+    <path d="M80,218 L122,218 M186,266 L222,282" stroke="url(#goldShoe)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F2EC"/>
+    </radialGradient>
+    <linearGradient id="terraS" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#9B462C"/><stop offset="48%" stop-color="#C96444"/><stop offset="100%" stop-color="#8A3C24"/>
+    </linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#1A1816" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <path d="M104,102 L180,102 L180,216 L166,278 L80,272 L96,154 Z" fill="url(#terraS)"/>
+    <path d="M180,102 L256,102 L264,154 L280,272 L194,278 L180,216 Z" fill="url(#terraS)"/>
+    <path d="M104,96 Q180,102 256,96 L258,120 Q180,126 102,120 Z" fill="#AD4F33"/>
+    <path d="M138,124 L132,210 M222,124 L228,210" stroke="#75301B" stroke-width="2.2" opacity="0.45"/>
+    <circle cx="180" cy="108" r="4.5" fill="#E3C499"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F2EC"/>
+    </radialGradient>
+    <linearGradient id="darkDen" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#1E2C42"/><stop offset="45%" stop-color="#354B6E"/><stop offset="100%" stop-color="#172336"/>
+    </linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#1A1816" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <path d="M104,104 L180,104 L180,218 L168,282 L82,276 L98,154 Z" fill="url(#darkDen)"/>
+    <path d="M180,104 L256,104 L262,154 L278,276 L192,282 L180,218 Z" fill="url(#darkDen)"/>
+    <path d="M104,98 Q180,104 256,98 L258,120 Q180,126 102,120 Z" fill="#1B283D"/>
+    <path d="M84,264 L169,270 M191,270 L276,264" stroke="#D5A664" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <circle cx="180" cy="109" r="4.5" fill="#D5AF5C"/>
+  </g>
+</svg>

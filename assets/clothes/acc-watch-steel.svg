@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%"><stop offset="0%" stop-color="#FFF"/><stop offset="100%" stop-color="#F6F2EC"/></radialGradient>
+    <linearGradient id="strap" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#4A2A15"/><stop offset="50%" stop-color="#7D4C2B"/><stop offset="100%" stop-color="#3E2210"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="50%" stop-color="#BCC4CE"/><stop offset="100%" stop-color="#757D87"/></linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%"><feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#1A1816" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <rect x="148" y="54" width="64" height="110" rx="8" fill="url(#strap)"/>
+    <rect x="148" y="256" width="64" height="110" rx="8" fill="url(#strap)"/>
+    <circle cx="180" cy="210" r="64" fill="url(#steel)"/>
+    <circle cx="180" cy="210" r="52" fill="#F8F6F1"/>
+    <line x1="180" y1="210" x2="180" y2="174" stroke="#1E1C1A" stroke-width="4" stroke-linecap="round"/>
+    <line x1="180" y1="210" x2="206" y2="222" stroke="#1E1C1A" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="180" cy="210" r="4.5" fill="#C5A059"/>
+  </g>
+</svg>

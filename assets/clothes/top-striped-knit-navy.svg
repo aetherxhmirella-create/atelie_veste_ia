@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F2EC"/>
+    </radialGradient>
+    <pattern id="breton" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#F2ECE0"/>
+      <rect y="14" width="24" height="9" fill="#1F2E48"/>
+    </pattern>
+    <linearGradient id="shadeOv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1A1816" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#1A1816" stop-opacity="0.18"/>
+    </linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="15" stdDeviation="11" flood-color="#1A1816" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <path d="M134,62 L78,86 L44,264 L78,270 L104,152 L106,316 Q180,324 254,316 L256,152 L282,270 L316,264 L282,86 L226,62 Q180,90 134,62 Z" fill="url(#breton)"/>
+    <path d="M134,62 L78,86 L44,264 L78,270 L104,152 L106,316 Q180,324 254,316 L256,152 L282,270 L316,264 L282,86 L226,62 Q180,90 134,62 Z" fill="url(#shadeOv)"/>
+    <path d="M136,62 Q180,92 224,62" fill="none" stroke="#1F2E48" stroke-width="6"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F2EC"/>
+    </radialGradient>
+    <linearGradient id="linL" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#CBB89A"/><stop offset="45%" stop-color="#E8DAC3"/><stop offset="100%" stop-color="#BEA98A"/>
+    </linearGradient>
+    <linearGradient id="linR" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#B9A485"/><stop offset="55%" stop-color="#E2D3BA"/><stop offset="100%" stop-color="#C4B092"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="11" flood-color="#1A1816" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <path d="M100,98 L180,98 L180,214 L166,294 L76,288 L94,148 Z" fill="url(#linL)"/>
+    <path d="M180,98 L260,98 L266,148 L284,288 L194,294 L180,214 Z" fill="url(#linR)"/>
+    <path d="M100,92 Q180,98 260,92 L262,116 Q180,122 98,116 Z" fill="#D4C1A3"/>
+    <!-- Tailored pleats -->
+    <path d="M140,118 L134,210" stroke="#9F8B6D" stroke-width="2" opacity="0.45"/>
+    <path d="M220,118 L226,210" stroke="#9F8B6D" stroke-width="2" opacity="0.45"/>
+    <path d="M180,118 L180,202" stroke="#8C785B" stroke-width="1.6" opacity="0.45"/>
+    <circle cx="180" cy="105" r="4.5" fill="#7B6244"/>
+    <path d="M78,274 L167,280 M193,280 L282,274" stroke="#9E896B" stroke-width="1.2" opacity="0.4"/>
+  </g>
+</svg>

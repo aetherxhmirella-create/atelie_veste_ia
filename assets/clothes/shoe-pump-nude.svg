@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F6F2EC"/>
+    </radialGradient>
+    <linearGradient id="nudeL" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#CFA282"/><stop offset="50%" stop-color="#EED2BC"/><stop offset="100%" stop-color="#B98B6B"/>
+    </linearGradient>
+    <filter id="sh" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#1A1816" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="360" height="420" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Back shoe -->
+    <path d="M130,174 C148,154 168,168 196,204 C218,230 250,234 300,226 L322,235 C298,250 256,252 222,246 C192,240 170,220 152,208 L148,274 L136,274 L134,198 Z" fill="url(#nudeL)"/>
+    <!-- Front shoe -->
+    <path d="M62,222 C80,202 100,216 128,252 C150,278 182,282 232,274 L254,283 C230,298 188,300 154,294 C124,288 102,268 84,256 L80,322 L68,322 L66,246 Z" fill="url(#nudeL)"/>
+    <!-- Interior shadow -->
+    <path d="M84,230 C110,248 134,264 168,268 C142,276 114,264 84,230 Z" fill="#8C6247" opacity="0.45"/>
+    <path d="M152,182 C178,200 202,216 236,220 C210,228 182,216 152,182 Z" fill="#8C6247" opacity="0.45"/>
+  </g>
+</svg>
